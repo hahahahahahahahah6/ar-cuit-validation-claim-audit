@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ar-cuit-validation-claim-audit"
+version = "0.1.0"
+description = "Audit Argentine tax code documentation claims"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[project.scripts]
+ar-cuit-validation-claim-audit = "ar_cuit_validation_claim_audit.audit:main"
